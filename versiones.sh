@@ -1,0 +1,17 @@
+#!/bin/bash
+
+echo "-------------------------"
+echo "| Versión | Tipo        |"
+echo "-------------------------"
+echo "| 16.04   | LTS         |"
+echo "| 17.04   | Interim     |"
+echo "| 17.10   | Interim     |"
+echo "| 18.04   | LTS         |"
+echo "| 18.10   | Interim     |"
+echo "| 19.04   | Interim     |"
+echo "| 21.04   | Interim     |"
+echo "| 22.10   | Interim     |"
+echo "| 24.04   | LTS         |"
+echo "| 25.10   | Interim     |"
+echo "| 28.04   | LTS         |"
+echo "-------------------------"
